@@ -1,0 +1,25 @@
+OBJECTIF BREVET - version iPhone (web app)
+
+Contenu :
+  index.html            l'application
+  manifest.webmanifest  nom, icône et couleurs de l'app
+  sw.js                 fonctionnement hors ligne
+  icons/                icônes de l'écran d'accueil
+
+1. Mettre en ligne (une seule fois), par exemple avec GitHub Pages (gratuit) :
+   - Créer un dépôt sur github.com (ex. : brevet).
+   - Y déposer TOUS ces fichiers et le dossier icons (bouton « Add file > Upload files »).
+   - Settings > Pages > Source : « Deploy from a branch », branche main, dossier / (root) > Save.
+   - Après une à deux minutes, l'adresse s'affiche : https://VOTRE-NOM.github.io/brevet/
+   (Tout hébergeur HTTPS de fichiers statiques convient : Netlify, Cloudflare Pages, votre propre serveur...)
+
+2. Installer sur l'iPhone :
+   - Ouvrir l'adresse dans Safari.
+   - Toucher le bouton Partager, puis « Sur l'écran d'accueil ».
+   - Laisser « Ouvrir comme app web » activé (iOS 26), puis « Ajouter ».
+   L'icône « Brevet » apparaît ; l'app s'ouvre en plein écran et fonctionne ensuite sans connexion.
+
+3. Mettre à jour : remplacer index.html dans le dépôt. L'app se met à jour à la prochaine ouverture avec connexion.
+
+Important : la progression est enregistrée dans l'iPhone. Pour la sauvegarder ou la transférer,
+utiliser « Mes progrès > Copier mon code de progression ».
